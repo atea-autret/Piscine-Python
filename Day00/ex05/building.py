@@ -1,6 +1,5 @@
 from sys import argv
 from sys import stdin
-import string
 
 
 def count_all_type(text: str):
@@ -30,6 +29,9 @@ def count_all_type(text: str):
 
 
 def main():
+    """'main'
+    Get the text from argv or stdin, then count its characters.
+    """
     try:
         if len(argv) > 2:
             raise AssertionError("more than one argument is provided")
