@@ -5,10 +5,11 @@ from os import get_terminal_size
 # enumerate(iterable, start=0), start fix the start number of the compteur
 # If needed we have to instal "pip install tqdm" on the evaluator's cumputer
 
-# FORMAT 
+# FORMAT
 # 100%|[=====================>          ]| 333/333
 # └─┬─┘└──────────────┬──────────────┘└────┬────┘
 # texte              bar                 texte
+
 
 def ft_tqdm(lst: range) -> None:
     """Display a progress bar while iterating over lst"""
@@ -18,7 +19,7 @@ def ft_tqdm(lst: range) -> None:
     # if the result is redirected we use 80 (a file have no width)
     except OSError:
         width = 80
-    text_len = len(f"100%|[]| {total}/{total}") + 1 #the line without the bar
+    text_len = len(f"100%|[]| {total}/{total}") + 1  # the line without the bar
     bar_width = width - text_len
     for i, elem in enumerate(lst, start=1):
         progress = i / total
@@ -26,5 +27,6 @@ def ft_tqdm(lst: range) -> None:
         filled = int(progress * bar_width)
         bar_to_print = "█" * filled + " " * (bar_width - filled)
         # \r goes back to the start of the line to overwrite the old bar
-        print(f"\r{int(progress * 100):3}%|{bar_to_print}| {i}/{total}", end="", flush=True)
+        print(f"\r{int(progress * 100):3}%|{bar_to_print}| {i}/{total}",
+              end="", flush=True)
         yield elem
