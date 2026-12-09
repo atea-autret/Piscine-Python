@@ -1,5 +1,6 @@
 import sys
 
+
 def main():
     try:
         if len(sys.argv) < 2:
@@ -13,6 +14,7 @@ def main():
         print("I'm Even." if number % 2 == 0 else "I'm Odd.")
     except AssertionError as e:
         print(f"AssertionError: {e}")
+
 
 if __name__ == "__main__":
     main()
