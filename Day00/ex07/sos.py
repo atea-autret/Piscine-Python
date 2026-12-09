@@ -20,6 +20,8 @@ def morse_cump(text: str) -> str:
             raise AssertionError("the arguments are bad")
         res.append(morse[char.upper()])
     return " ".join(res)
+
+    # Another way to write it -> to learn and implement
     # if not all(char.isalnum() or char == " " for c in text)
         # raise AssertionError("the arguments are bad")
 
