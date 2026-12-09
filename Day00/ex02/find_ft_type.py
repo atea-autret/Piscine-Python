@@ -10,5 +10,5 @@ def all_thing_is_obj(object: any) -> int:
     elif type(object) is str:
         print(object, "is in the kitchen : ", type(object))
     else:
-        print("Type not found");
+        print("Type not found")
     return 42
