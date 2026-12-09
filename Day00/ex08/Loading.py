@@ -3,6 +3,7 @@ from os import get_terminal_size
 # PERSONNAL DOCUMENTATION
 # In python enumerate is use to read an iterable object (list, tuple, str...)
 # enumerate(iterable, start=0), start fix the start number of the compteur
+# If needed we have to instal "pip install tqdm" on the evaluator's cumputer
 
 # FORMAT 
 # 100%|[=====================>          ]| 333/333
