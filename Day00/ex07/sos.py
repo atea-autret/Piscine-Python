@@ -2,6 +2,7 @@ from sys import argv
 
 
 def morse_cump(text: str) -> str:
+    """Convert a string into International Morse Code."""
     morse = {
         "A": ".-", "B": "-...", "C": "-.-.", "D": "..",
         "E": ".", "F": "..-.", "G": "--.", "H": "....",
@@ -21,12 +22,8 @@ def morse_cump(text: str) -> str:
         res.append(morse[char.upper()])
     return " ".join(res)
 
-    # Another way to write it -> to learn and implement
-    # if not all(char.isalnum() or char == " " for c in text)
-    #     raise AssertionError("the arguments are bad")
-
-
 def main():
+     """Check the command-line argument and print it in Morse Code."""
     try:
         if len(argv) != 2:
             raise AssertionError("bad input")
